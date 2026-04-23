@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>23 Nisan Özel 🥳</title>
+    <style>
+        body {
+            background: linear-gradient(135deg, #ff0000 0%, #ffffff 100%);
+            font-family: 'Arial Black', Gadget, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            text-align: center;
+        }
+        .container {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 50px;
+            border-radius: 30px;
+            border: 5px solid #ff0000;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+            max-width: 450px;
+            width: 90%;
+        }
+        h1 { color: #ff0000; font-size: 2rem; margin-bottom: 25px; text-transform: uppercase; }
+        p { color: #333; font-size: 1.3rem; font-weight: bold; margin-bottom: 25px; }
+        
+        button {
+            background-color: #ff0000;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: 0.3s;
+            margin: 10px;
+            box-shadow: 0 5px 15px rgba(255,0,0,0.3);
+        }
+        
+        button:hover { 
+            transform: translateY(-5px) scale(1.05); 
+            background-color: #cc0000;
+        }
+
+        .kotu-btn { background-color: #555; }
+        .gizli { display: none; }
+        
+        .ay-yildiz { font-size: 5rem; color: #ff0000; margin-bottom: 10px; }
+        .celebration { font-size: 3rem; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div id="step1">
+        <h1>MERHABA ELUL</h1>
+        <button onclick="nextStep(2)">Merhaba</button>
+    </div>
+
+    <div id="step2" class="gizli">
+        <p>Nasılsın elul?</p>
+        <button onclick="nextStep(3)">İyi</button>
+        <button class="kotu-btn" onclick="nextStep(4)">Kötü</button>
+    </div>
+
+    <div id="step3" class="gizli">
+        <p>İyi olmana sevindim! 😊 <br><br>Şimdi gününü daha iyi yapmak için şuna tıkla:</p>
+        <button onclick="nextStep(5)">Tıkla</button>
+    </div>
+
+    <div id="step4" class="gizli">
+        <p>Kötü olmana üzüldüm... 😔 <br><br>Nedenini ayrıyeten <b>@sahanveyseltkc</b>'ye anlatabilirsin ama seni biraz mutlu edecek bir şey için tıkla:</p>
+        <button onclick="nextStep(5)">Tıkla</button>
+    </div>
+
+    <div id="step5" class="gizli">
+        <div class="ay-yildiz">☪</div>
+        <div class="celebration">🥳🥳</div>
+        <h1 style="font-size: 1.8rem;">23 NİSAN KUTLU OLSUN!</h1>
+        <p>Ulusal Egemenlik ve Çocuk Bayramın Kutlu Olsun elul! </p>
+        <p style="color: #ff0000; font-size: 1.5rem;">Seni çok seviyorum ❤️</p>
+    </div>
+</div>
+
+<script>
+    function nextStep(step) {
+        document.getElementById('step1').classList.add('gizli');
+        document.getElementById('step2').classList.add('gizli');
+        document.getElementById('step3').classList.add('gizli');
+        document.getElementById('step4').classList.add('gizli');
+        document.getElementById('step5').classList.add('gizli');
+        document.getElementById('step' + step).classList.remove('gizli');
+    }
+</script>
+
+</body>
+</html>
